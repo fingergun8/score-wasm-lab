@@ -60,7 +60,3 @@ def run(src,seconds=135):
         finally:
             if p.poll() is None:p.kill()
             job.Close()
-
-
-
-

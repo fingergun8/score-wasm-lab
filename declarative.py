@@ -16,4 +16,3 @@ for i in range(3):
                      midi_attacks=sum(m.type=='note_on' and bool(m.velocity) for track in midi.tracks for m in track)))
 print(rows)
 Path(sys.argv[1]).write_text(json.dumps(rows,indent=2))
-

@@ -27,7 +27,7 @@ The book exercises voice, two lyric lines, both piano hands, simultaneous voices
 
 Visual inspection of both page pairs found five systems per page with visible differences in spacing, lyric placement and beams. Text spans match as multisets (124 and 112), with changed order. Both have 844 and 843 paths and matching view boxes. Geometry differs. At 1260 × 1782 with the same Edge rasterizer, 17.277% and 12.316% of pixels differed by more than 32 gray levels. Small positional changes affect many pixels. These percentages cannot measure note errors. The comparison gives no guarantee for every articulation or syllable.
 
-[Native 1](results/native-1.png) · [WASM 1](results/wasm-1.png) · [Native 2](results/native-2.png) · [WASM 2](results/wasm-2.png) · [MIDI](results/johnny/score.midi) · [MP3](results/johnny-preview.mp3)
+[Native 1](results/native-1.png) · [WASM 1](results/wasm-1.png) · [Native 2](results/native-2.png) · [WASM 2](results/wasm-2.png) · [MIDI](results/johnny/score.midi)
 
 ## Sources and reuse
 

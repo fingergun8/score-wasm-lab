@@ -17,4 +17,3 @@ for file,digest in json.loads((root/'trusted.json').read_text()).items():
     (out/(name+'.log')).write_bytes(p.stdout)
     print(name,timings[name],flush=True)
 (out/'native.json').write_text(json.dumps(timings,indent=2))
-

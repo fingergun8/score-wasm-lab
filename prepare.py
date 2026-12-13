@@ -18,4 +18,3 @@ def prepare(file):
                 data=data[:start]+b"import factory from './lilypond.mjs'\nfunction loadEngine(){return factory}\n"+data[end:]
             (dest/Path(name).name).write_bytes(data)
 if __name__=='__main__': prepare(Path(sys.argv[1]))
-

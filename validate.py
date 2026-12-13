@@ -155,4 +155,3 @@ def validate(reply):
     result={f'page-{i}.svg':pages[j] for i,j in enumerate(nums,1)}
     if music:result['score.midi']=music
     return result
-

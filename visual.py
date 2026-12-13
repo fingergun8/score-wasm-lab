@@ -42,4 +42,3 @@ with sync_playwright() as pw:
     print(stats)
     (out/'visual.json').write_text(json.dumps(stats,indent=2))
     b.close()
-

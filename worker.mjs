@@ -25,6 +25,3 @@ if (!r.exitCode) {
 }
 console.log(JSON.stringify({code:r.exitCode,logs:r.logs.join("\n").slice(-2048),files,
   load_ms:Math.round(t1-t0),compile_ms:Math.round(t2-t1)}));
-
-
-

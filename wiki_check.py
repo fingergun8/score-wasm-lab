@@ -12,4 +12,3 @@ for name,expected in [('before',(2,3,2)),('legacy',(2,3,2)),('after',(4,5,0)),
         if not (folder/'core'/path[1:]).is_file():raise ValueError('missing image or MIDI')
     result[name]={'rendered':got[0],'images':got[1],'disabled':got[2]}
 print(json.dumps(result,indent=2))
-

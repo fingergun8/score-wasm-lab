@@ -57,4 +57,3 @@ for p in sorted(raw.glob('*.json')):
                          native_us_per_quarter=ta,wasm_us_per_quarter=tb,same_events=x==y,same_timed_multiset=Counter(x)==Counter(y),event_count=[len(x),len(y)],binary_equal=mid.read_bytes()==data['score.midi'])
 (out/'summary.json').write_text(json.dumps(rows,indent=2))
 for row in rows:print(row)
-

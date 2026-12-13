@@ -41,5 +41,3 @@ def seed(runs,cache):
     (cache.parent/'negative.wiki').write_text('\n'.join([blocks[1].replace('raw="1"','raw="1" sound="1"'),
               '<score>{c}</score>','<score raw="1">{d}</score>']),encoding='utf8',newline='\n')
 if __name__=='__main__':seed(Path(sys.argv[1]),Path(sys.argv[2]))
-
-

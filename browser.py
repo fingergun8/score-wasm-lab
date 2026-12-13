@@ -45,4 +45,3 @@ with sync_playwright() as pw:
         print(case,results[case],flush=True)
         Path(sys.argv[1]).write_text(json.dumps(results,indent=2))
     b.close()
-

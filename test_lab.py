@@ -69,4 +69,3 @@ class Profile(unittest.TestCase):
         self.assertNotEqual(bad['code'],0)
         self.assertFalse(bad['files'])
         self.assertEqual(set(validate(run((ROOT/'cases/mediawiki.ly').read_bytes()))),{'page-1.svg','score.midi'})
-

@@ -39,4 +39,3 @@ for name in ['Time_signature','C_major','Dorian_mode','Major_scale','Ode_to_Joy'
     print(row,flush=True)
     rows.append(row)
     (out/'tempo.json').write_text(json.dumps(rows,indent=2))
-

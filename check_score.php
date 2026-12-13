@@ -33,4 +33,3 @@ if ( str_contains( $score->embedLilypondCode( $custom, 'nederlands', '' ), '100'
 	throw new RuntimeException( 'Overwrote custom tempo' );
 }
 echo "8 MIDI policy combinations and 2 wrapper checks passed.\n";
-

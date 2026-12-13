@@ -13,4 +13,3 @@ def measure(folder):
 if __name__=='__main__':
     from pathlib import Path
     measure(Path(sys.argv[1]))
-

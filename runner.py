@@ -6,4 +6,3 @@ elif sys.platform == "linux":
     from linux_runner import ROOT, Reject, run
 else:
     raise RuntimeError("Unsupported platform")
-
