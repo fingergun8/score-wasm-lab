@@ -1,0 +1,27 @@
+{
+  "before": {
+    "rendered": 2,
+    "images": 3,
+    "disabled": 2
+  },
+  "legacy": {
+    "rendered": 2,
+    "images": 3,
+    "disabled": 2
+  },
+  "after": {
+    "rendered": 4,
+    "images": 5,
+    "disabled": 0
+  },
+  "negative": {
+    "rendered": 0,
+    "images": 0,
+    "disabled": 3
+  },
+  "stored": {
+    "rendered": 4,
+    "images": 5,
+    "disabled": 0
+  }
+}

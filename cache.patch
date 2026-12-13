@@ -1,0 +1,55 @@
+diff --git a/includes/Score.php b/includes/Score.php
+index 8922fd6..e992985 100644
+--- a/includes/Score.php
++++ b/includes/Score.php
+@@ -515,6 +515,10 @@ class Score {
+ 			$metaData = [];
+ 		}
+ 
++		// Only trust an explicit omission from a new render. Older cache entries
++		// without a MIDI file must keep following the existing miss path.
++		$allowMissingMidi = ( $metaData['midiStored'] ?? null ) === false
++			&& !self::needsMidi( $options );
+ 		if (
+ 			!isset( $existingFiles[$metaDataFileName] )
+ 			|| (
+@@ -525,7 +529,8 @@ class Score {
+ 				!isset( $metaData[$imageFileName]['size'] )
+ 				&& !isset( $metaData[$multi1FileName]['size'] )
+ 			)
+-			|| !isset( $existingFiles[$midiFileName] ) ) {
++			|| ( !$allowMissingMidi && !isset( $existingFiles[$midiFileName] ) )
++		) {
+ 			$existingFiles += self::generateSvgAndMidi( $code, $options, $metaData );
+ 		}
+ 
+@@ -667,6 +672,10 @@ class Score {
+ 		return Html::rawElement( 'div', $attributes, $link );
+ 	}
+ 
++	private static function needsMidi( array $options ): bool {
++		return !$options['raw'] || ( $options['generate_audio'] && !$options['override_midi'] );
++	}
++
+ 	/**
+ 	 * Generates score SVG file(s) and a MIDI file. Stores lilypond file.
+ 	 *
+@@ -753,14 +762,11 @@ class Score {
+ 			throw new ScoreException( 'score-noimages' );
+ 		}
+ 
+-		$needMidi = false;
+-		$haveMidi = $result->wasReceived( 'file.midi' );
+-		if ( !$options['raw'] || ( $options['generate_audio'] && !$options['override_midi'] ) ) {
+-			$needMidi = true;
+-			if ( !$haveMidi ) {
+-				throw new ScoreException( 'score-nomidi' );
+-			}
++		$needMidi = self::needsMidi( $options );
++		if ( $needMidi && !$result->wasReceived( 'file.midi' ) ) {
++			throw new ScoreException( 'score-nomidi' );
+ 		}
++		$metaData['midiStored'] = $needMidi;
+ 
+ 		// Create the destination directory if it doesn't exist
+ 		$backend = self::getBackend();

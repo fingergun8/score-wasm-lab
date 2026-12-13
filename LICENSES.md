@@ -1,0 +1,20 @@
+# Reuse and attribution
+
+This is an independent research repository. It does not ship the LilyPond compiler, WASM runtime, fonts, soundfont, browser, PHP wiki, downloaded dependency archives, native executables or a VM image. It contains separate software and musical examples. Keep this attribution with copies.
+
+| Material | Terms and provenance |
+|---|---|
+|Lab scripts, analysis and original software changes|GPL-3.0-or-later. See [COPYING](COPYING). AI assistance was used to develop the code and report.|
+|Diffs and portions of the Score wrapper|[MediaWiki Score](https://gerrit.wikimedia.org/r/plugins/gitiles/mediawiki/extensions/Score/+/cc8946e38755694dc2ec83e3ff4e46c946c1e96a/) by Alexander Klauer, Étienne Beaulé and contributors, GPL-3.0-or-later. Changes to MIDI defaults and cache metadata are in the respective patches.|
+|Five English Wikipedia excerpts|[C major](https://en.wikipedia.org/wiki/C_major), [Dorian mode](https://en.wikipedia.org/wiki/Dorian_mode), [Major scale](https://en.wikipedia.org/wiki/Major_scale), [Ode to Joy](https://en.wikipedia.org/wiki/Ode_to_Joy), [Time signature](https://en.wikipedia.org/wiki/Time_signature). Each article's contributors are credited via its linked history. First score excerpts retrieved 13 December 2026 and wrapped in LilyPond for testing. The matching case directories contain renderings. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).|
+|Euphonium|[Wikipedia contributors, revision 1388048250](https://en.wikipedia.org/w/index.php?title=Euphonium&oldid=1388048250), via [Score's test data](https://gerrit.wikimedia.org/r/plugins/gitiles/mediawiki/extensions/Score/+/cc8946e38755694dc2ec83e3ff4e46c946c1e96a/tests/phpunit/includes/testdata/README.md). CC BY-SA 4.0.|
+|Short exercises|Four-note examples adapted with headers and layout from [MediaWiki contributors](https://www.mediawiki.org/wiki/Extension:Score) and [Wikisource contributors](https://en.wikisource.org/wiki/Help:Sheet_music). CC BY-SA 4.0 for the wiki adaptations. The elementary CDEF scale from [T448212](https://phabricator.wikimedia.org/T448212) was converted with abc2ly and Score's removeTagline. No ticket prose is included.|
+|Johnny’s in Town|George W. Meyer and Abe Olman, words by Jack Yellen. Leo Feist, New York, 1919, plate 4142-2. [Commons scan and US public-domain statement](https://commons.wikimedia.org/wiki/File:Johnny%27s_in_town_(IA_johnnysintown00meye).pdf). The transcription, extracts, MusicXML and their renderings are new work based on that edition. Original editorial contributions are offered under CC BY-SA 4.0 to the extent protected. This does not extend the term of the underlying work or establish its status in every jurisdiction. No archival recording is included.|
+
+The examples and results form a collection with the software. Preserve the license, author links and change notices for the individual materials. See [Wikimedia reuse terms](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) and [CC BY-SA 4.0 legal code](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en). No endorsement by the original authors or Wikimedia is implied.
+
+## Local dependencies
+
+The pinned [sightread package](https://github.com/sightread/lilypond-wasm/tree/c6f21637ef7e9b75f5ab64a06f2762311f564f46) declares GPL-3.0-or-later, OFL-1.1, AGPL-3.0-only with Font-exception-2.0 and the GUST Font License. Its THIRD-PARTY-NOTICES explains font treatment and additional library licenses. The local loader modification is described in prepare.py. Do not redistribute the assembled engine directory as part of this source tree. Anyone packaging it must separately address corresponding sources, notices and applicable relinking requirements.
+
+Music synthesis was a local diagnostic with FluidSynth, TimGM6mb and FFmpeg/libmp3lame. No sample bank or synthesized audio is distributed here. Requirements are installed separately. Their authors' licenses remain applicable. This inventory records a scope review, not a legal opinion.

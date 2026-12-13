@@ -1,0 +1,526 @@
+[
+  {
+    "case": "abc",
+    "code": 0,
+    "load_ms": 459,
+    "compile_ms": 3297,
+    "peak_MiB": 892.1,
+    "job_ms": 5091,
+    "bytes": {
+      "page-1.svg": 4106,
+      "score.midi": 155
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 0,
+        "same_box": true,
+        "paths": [
+          6,
+          6
+        ],
+        "same_glyph_paths": 0,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        4,
+        4
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        1000000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": true,
+      "same_timed_multiset": true,
+      "event_count": [
+        13,
+        13
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "C_major",
+    "code": 0,
+    "load_ms": 521,
+    "compile_ms": 3192,
+    "peak_MiB": 892.4,
+    "job_ms": 6180,
+    "bytes": {
+      "page-1.svg": 2738,
+      "score.midi": 124
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 0,
+        "same_box": true,
+        "paths": [
+          2,
+          2
+        ],
+        "same_glyph_paths": 0,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        0,
+        0
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        600000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": false,
+      "same_timed_multiset": false,
+      "event_count": [
+        6,
+        6
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "chorus",
+    "code": 0,
+    "load_ms": 463,
+    "compile_ms": 23723,
+    "peak_MiB": 892.4,
+    "job_ms": 25897,
+    "bytes": {
+      "page-1.svg": 350529
+    },
+    "pages": [
+      {
+        "text_order_equal": false,
+        "text_multiset_equal": true,
+        "tspans": 110,
+        "same_box": true,
+        "paths": [
+          843,
+          843
+        ],
+        "same_glyph_paths": 136,
+        "identical": false
+      }
+    ]
+  },
+  {
+    "case": "Dorian_mode",
+    "code": 0,
+    "load_ms": 528,
+    "compile_ms": 3449,
+    "peak_MiB": 892.0,
+    "job_ms": 5926,
+    "bytes": {
+      "page-1.svg": 6816,
+      "score.midi": 188
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 4,
+        "same_box": true,
+        "paths": [
+          11,
+          11
+        ],
+        "same_glyph_paths": 2,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        8,
+        8
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        600000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": false,
+      "same_timed_multiset": false,
+      "event_count": [
+        21,
+        21
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "euphonium",
+    "code": -1,
+    "job_ms": 4745
+  },
+  {
+    "case": "invalid",
+    "code": 1,
+    "load_ms": 624,
+    "compile_ms": 2774,
+    "peak_MiB": 892.4,
+    "job_ms": 5333
+  },
+  {
+    "case": "johnny",
+    "code": 0,
+    "load_ms": 432,
+    "compile_ms": 50215,
+    "peak_MiB": 893.2,
+    "job_ms": 51927,
+    "bytes": {
+      "page-1.svg": 350237,
+      "page-2.svg": 351097,
+      "score.midi": 12271
+    },
+    "pages": [
+      {
+        "text_order_equal": false,
+        "text_multiset_equal": true,
+        "tspans": 124,
+        "same_box": true,
+        "paths": [
+          844,
+          844
+        ],
+        "same_glyph_paths": 114,
+        "identical": false
+      },
+      {
+        "text_order_equal": false,
+        "text_multiset_equal": true,
+        "tspans": 112,
+        "same_box": true,
+        "paths": [
+          843,
+          843
+        ],
+        "same_glyph_paths": 136,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        1398,
+        1398
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        555555
+      ],
+      "wasm_us_per_quarter": [
+        555555
+      ],
+      "same_events": true,
+      "same_timed_multiset": true,
+      "event_count": [
+        2808,
+        2808
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "johnny",
+    "code": 0,
+    "load_ms": 526,
+    "compile_ms": 49045,
+    "peak_MiB": 891.9,
+    "job_ms": 51112,
+    "bytes": {
+      "page-1.svg": 350237,
+      "page-2.svg": 351097,
+      "score.midi": 12271
+    }
+  },
+  {
+    "case": "Major_scale",
+    "code": 0,
+    "load_ms": 524,
+    "compile_ms": 3434,
+    "peak_MiB": 891.7,
+    "job_ms": 5533,
+    "bytes": {
+      "page-1.svg": 5234,
+      "score.midi": 173
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 0,
+        "same_box": true,
+        "paths": [
+          9,
+          9
+        ],
+        "same_glyph_paths": 0,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        8,
+        8
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        600000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": false,
+      "same_timed_multiset": false,
+      "event_count": [
+        20,
+        20
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "mediawiki",
+    "code": 0,
+    "load_ms": 658,
+    "compile_ms": 3938,
+    "peak_MiB": 892.4,
+    "job_ms": 6071,
+    "bytes": {
+      "page-1.svg": 4247,
+      "score.midi": 146
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 0,
+        "same_box": true,
+        "paths": [
+          6,
+          6
+        ],
+        "same_glyph_paths": 0,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        4,
+        4
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        1000000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": true,
+      "same_timed_multiset": true,
+      "event_count": [
+        12,
+        12
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "mediawiki",
+    "code": 0,
+    "load_ms": 514,
+    "compile_ms": 4164,
+    "peak_MiB": 894.7,
+    "job_ms": 6461,
+    "bytes": {
+      "page-1.svg": 4247,
+      "score.midi": 146
+    }
+  },
+  {
+    "case": "Ode_to_Joy",
+    "code": 0,
+    "load_ms": 479,
+    "compile_ms": 5523,
+    "peak_MiB": 891.8,
+    "job_ms": 7549,
+    "bytes": {
+      "page-1.svg": 38976,
+      "score.midi": 708
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 3,
+        "same_box": true,
+        "paths": [
+          80,
+          80
+        ],
+        "same_glyph_paths": 7,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        62,
+        62
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        600000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": false,
+      "same_timed_multiset": false,
+      "event_count": [
+        131,
+        131
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "Time_signature",
+    "code": 0,
+    "load_ms": 471,
+    "compile_ms": 3538,
+    "peak_MiB": 895.4,
+    "job_ms": 5583,
+    "bytes": {
+      "page-1.svg": 4378,
+      "score.midi": 143
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 0,
+        "same_box": true,
+        "paths": [
+          6,
+          6
+        ],
+        "same_glyph_paths": 0,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        3,
+        3
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        600000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": false,
+      "same_timed_multiset": false,
+      "event_count": [
+        11,
+        11
+      ],
+      "binary_equal": false
+    }
+  },
+  {
+    "case": "verse",
+    "code": 0,
+    "load_ms": 443,
+    "compile_ms": 19547,
+    "peak_MiB": 892.4,
+    "job_ms": 21426,
+    "bytes": {
+      "page-1.svg": 288419
+    },
+    "pages": [
+      {
+        "text_order_equal": false,
+        "text_multiset_equal": true,
+        "tspans": 108,
+        "same_box": true,
+        "paths": [
+          689,
+          689
+        ],
+        "same_glyph_paths": 89,
+        "identical": false
+      }
+    ]
+  },
+  {
+    "case": "wikisource",
+    "code": 0,
+    "load_ms": 588,
+    "compile_ms": 3431,
+    "peak_MiB": 893.9,
+    "job_ms": 5597,
+    "bytes": {
+      "page-1.svg": 5657,
+      "score.midi": 146
+    },
+    "pages": [
+      {
+        "text_order_equal": true,
+        "text_multiset_equal": true,
+        "tspans": 0,
+        "same_box": true,
+        "paths": [
+          6,
+          6
+        ],
+        "same_glyph_paths": 0,
+        "identical": false
+      }
+    ],
+    "midi": {
+      "attacks": [
+        4,
+        4
+      ],
+      "native_only": 0,
+      "wasm_only": 0,
+      "native_us_per_quarter": [
+        1000000
+      ],
+      "wasm_us_per_quarter": [
+        1000000
+      ],
+      "same_events": true,
+      "same_timed_multiset": true,
+      "event_count": [
+        12,
+        12
+      ],
+      "binary_equal": false
+    }
+  }
+]

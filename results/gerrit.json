@@ -1,0 +1,56 @@
+[
+  {
+    "_number": 1382696,
+    "subject": "Disallow use of #(..) Scheme code blocks in LilyPond",
+    "current_revision": "0be71a383aa03b1c06d6c20b65ace21ad2628bb4",
+    "updated": "2026-12-12 12:17:25.000000000"
+  },
+  {
+    "_number": 1385644,
+    "subject": "Remove unused Config service from hook handler",
+    "current_revision": "43e9e31e29cd9fc8095e1897b230c0c3e8327952",
+    "updated": "2026-12-11 19:36:03.000000000"
+  },
+  {
+    "_number": 1313973,
+    "subject": "Add inline score attribute to produce inline music in a span element",
+    "current_revision": "5bfae6b5463ae76b4e7aa6f46ab31c1efd4c7086",
+    "updated": "2026-12-08 20:52:50.000000000"
+  },
+  {
+    "_number": 1382248,
+    "subject": "DeleteOldScoreFiles: Extra dry run output",
+    "current_revision": "e39fb39d1e9ec07c428eb1f1b9eda4911af444cd",
+    "updated": "2026-12-06 06:03:16.000000000"
+  },
+  {
+    "_number": 1380059,
+    "subject": "DeleteOldScoreFiles: Delete all PNG files",
+    "current_revision": "7c1783ff4f4a6bbca3cdb39530fa1b208217fedf",
+    "updated": "2026-12-06 05:56:10.000000000"
+  },
+  {
+    "_number": 1379125,
+    "subject": "Add Special:ListScores to list all score tags",
+    "current_revision": "ec63cbb05f34e6809454d187c25ee91bfaddff64",
+    "updated": "2026-12-03 15:11:23.000000000"
+  },
+  {
+    "_number": 1248423,
+    "subject": "Prevent saving invalid musical notation",
+    "current_revision": "6d3b86c086ed640625be3a0f1ea7ce3059a32502",
+    "updated": "2026-03-05 11:20:03.000000000"
+  },
+  {
+    "_number": 524004,
+    "subject": "Remove audio generation functionality",
+    "current_revision": "0e73704d4ff712804ce79b802520cb601f6f3384",
+    "updated": "2019-07-24 22:07:54.000000000"
+  },
+  {
+    "_number": 511146,
+    "subject": "Split extension into various classes",
+    "current_revision": "d560b70c40bda4aec52b15e4158324cf22289981",
+    "updated": "2019-05-19 10:54:14.000000000"
+  }
+]

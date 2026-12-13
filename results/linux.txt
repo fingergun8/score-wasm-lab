@@ -1,0 +1,19 @@
+Local serial console transcript (QEMU TCG, 2304 MiB, two vCPUs, -nic none)
+Linux (none) 6.12.115-0-virt #1-Alpine SMP PREEMPT_DYNAMIC 2026-11-01 10:34:06 x86_64 GNU/Linux
+deno 2.9.7 (stable, release, x86_64-unknown-linux-gnu)
+v8 15.0.245.2-rusty
+typescript 6.0.3
+Python 3.13.18
+test_engine (test_lab.Profile.test_engine) ... ok
+test_evidence (test_lab.Profile.test_evidence) ... ok
+test_music (test_lab.Profile.test_music) ... ok
+test_pages (test_lab.Profile.test_pages) ... ok
+test_publish (test_lab.Profile.test_publish) ... ok
+test_source (test_lab.Profile.test_source) ... ok
+test_svg (test_lab.Profile.test_svg) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 145.402s
+
+OK
+[  159.137219] reboot: Power down

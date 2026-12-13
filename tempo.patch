@@ -1,0 +1,12 @@
+diff --git a/includes/Score.php b/includes/Score.php
+--- a/includes/Score.php
++++ b/includes/Score.php
+@@ -1091,7 +1091,7 @@
+ 		if ( !str_contains( $lilypondCode, "\\midi" ) ) {
+ 			$options .= <<<LY
+ 	\\midi {
+-		\\context { \Score tempoWholesPerMinute = #(ly:make-moment 100 4) }
++		\\tempo 4 = 100
+ 	}
+ LY;
+ 		}

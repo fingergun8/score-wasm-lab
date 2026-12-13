@@ -1,0 +1,12 @@
+test_engine (test_lab.Profile.test_engine) ... ok
+test_evidence (test_lab.Profile.test_evidence) ... ok
+test_music (test_lab.Profile.test_music) ... ok
+test_pages (test_lab.Profile.test_pages) ... ok
+test_publish (test_lab.Profile.test_publish) ... ok
+test_source (test_lab.Profile.test_source) ... ok
+test_svg (test_lab.Profile.test_svg) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 8.024s
+
+OK

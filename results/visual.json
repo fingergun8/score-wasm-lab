@@ -1,0 +1,33 @@
+{
+  "local_wiki_images": [
+    [
+      794,
+      1123
+    ],
+    [
+      794,
+      1123
+    ],
+    [
+      794,
+      1123
+    ],
+    [
+      794,
+      1123
+    ],
+    [
+      794,
+      1123
+    ]
+  ],
+  "version": "159.0.4402.55",
+  "1": {
+    "changed_gt_32_percent": 17.277,
+    "mean_absolute_gray_delta": 26.342
+  },
+  "2": {
+    "changed_gt_32_percent": 12.316,
+    "mean_absolute_gray_delta": 16.213
+  }
+}

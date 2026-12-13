@@ -1,0 +1,9 @@
+{
+  "source_sha256": "56ad08fccd98df27b6e7324ea8a065c94f7733abccf9c087fbaa0421b7c5f3f3",
+  "profile": "svg-minimal-1",
+  "engine": "sightread-0.2.0",
+  "artifacts": {
+    "page-1.svg": "8a73455519fade2cf86e462c40ad5928e7c11d1a9598026c477623c68f245d8b",
+    "score.midi": "e0fdeb3cac0f236a6ac63481a1c95bc6895b79876beb61da01c6582cb26fd78d"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": "159.0.4402.55",
+  "mediawiki": {
+    "load_ms": 5534,
+    "compile_ms": 2561,
+    "code": 0,
+    "sizes": {
+      "score.midi": 146,
+      "score.svg": 4401
+    },
+    "elapsed_ms": 8230
+  },
+  "johnny": {
+    "load_ms": 4074,
+    "compile_ms": 43624,
+    "code": 0,
+    "sizes": {
+      "score.midi": 12271,
+      "score-2.svg": 351413,
+      "score-3.svg": 352473
+    },
+    "elapsed_ms": 47752
+  },
+  "euphonium": {
+    "error": "RuntimeError",
+    "elapsed_ms": 6715
+  }
+}

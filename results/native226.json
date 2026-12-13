@@ -1,0 +1,54 @@
+{
+  "chorus": {
+    "code": 0,
+    "elapsed_ms": 22244
+  },
+  "euphonium": {
+    "code": 1,
+    "elapsed_ms": 3257
+  },
+  "invalid": {
+    "code": 1,
+    "elapsed_ms": 3122
+  },
+  "johnny": {
+    "code": 0,
+    "elapsed_ms": 33590
+  },
+  "mediawiki": {
+    "code": 0,
+    "elapsed_ms": 3677
+  },
+  "verse": {
+    "code": 0,
+    "elapsed_ms": 16976
+  },
+  "wikisource": {
+    "code": 0,
+    "elapsed_ms": 3835
+  },
+  "C_major": {
+    "code": 0,
+    "elapsed_ms": 4083
+  },
+  "Dorian_mode": {
+    "code": 0,
+    "elapsed_ms": 5367
+  },
+  "Major_scale": {
+    "code": 0,
+    "elapsed_ms": 5797
+  },
+  "Ode_to_Joy": {
+    "code": 0,
+    "elapsed_ms": 6795
+  },
+  "Time_signature": {
+    "code": 0,
+    "elapsed_ms": 3956
+  },
+  "abc": {
+    "code": 0,
+    "elapsed_ms": 4592
+  }
+}

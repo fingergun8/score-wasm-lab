@@ -1,0 +1,75 @@
+[
+  {
+    "case": "Time_signature",
+    "native_tempi": [
+      600000
+    ],
+    "native_unchanged": true,
+    "new_matches": true,
+    "new_wasm_tempi": [
+      600000
+    ]
+  },
+  {
+    "case": "C_major",
+    "native_tempi": [
+      600000
+    ],
+    "native_unchanged": true,
+    "new_matches": true,
+    "new_wasm_tempi": [
+      600000
+    ]
+  },
+  {
+    "case": "Dorian_mode",
+    "native_tempi": [
+      600000
+    ],
+    "native_unchanged": true,
+    "new_matches": true,
+    "new_wasm_tempi": [
+      600000
+    ]
+  },
+  {
+    "case": "Major_scale",
+    "native_tempi": [
+      600000
+    ],
+    "native_unchanged": true,
+    "new_matches": true,
+    "new_wasm_tempi": [
+      600000
+    ]
+  },
+  {
+    "case": "Ode_to_Joy",
+    "native_tempi": [
+      600000
+    ],
+    "native_unchanged": true,
+    "new_matches": true,
+    "new_wasm_tempi": [
+      600000
+    ]
+  },
+  {
+    "case": "explicit",
+    "old_matches": true,
+    "old_wasm_tempi": [
+      666666,
+      833333
+    ],
+    "native_tempi": [
+      666666,
+      833333
+    ],
+    "native_unchanged": true,
+    "new_matches": true,
+    "new_wasm_tempi": [
+      666666,
+      833333
+    ]
+  }
+]
